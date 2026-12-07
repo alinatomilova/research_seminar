@@ -318,7 +318,7 @@
     % \@keywordsEn
 }
 
-\newcommand*\@makeAbstract{\@abstract{abstract-ru}{abstract-en}}
+\newcommand*\@makeAbstract{\@abstract{parts/abstract-ru}{parts/abstract-en}}
 \newcommand*\setAbstractResource[2]{%
     \def\@makeAbstract{\@abstract{#1}{#2}}%
 }
@@ -475,6 +475,7 @@
         \end{refcontext}
 
         \@setThesisKeysDefaults % Fallback arguments to defaults, so that current options won't be implicitly used later
+    \def\@currenvir{document}
     \enddocument
 }
 
