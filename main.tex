@@ -1,0 +1,34 @@
+\documentclass{includes/Thesis}
+
+\usepackage{amsmath,amssymb}
+
+\addbibresource{parts/refs.bib}
+
+\fancyfoot[C]{\thepage/\pageref{LastPage}}
+
+\begin{thesis}[
+    title = Послойный профиль потока в LLM и предсказание удаляемых слоёв,
+    year = 2026,
+    authorGroup = БПАДИ242С,
+    authorName = Томилова А.В,
+    isAuthorFemale,
+    academicTeacherTitle = {\underline{\hspace{5cm}}},
+    academicTeacherName = {\underline{\hspace{3cm}}},
+    isAcademic,
+    UDC = {\underline{\hspace{2cm}}},
+    educationalProgram = {Прикладной анализ данных и искусственный интеллект},
+]
+
+    \makeatletter
+    \renewcommand*\@makeAbstract{}
+    \renewcommand*\@makeConclusion{}
+    \makeatother
+
+    \setTerminologyResource{parts/terminology}
+
+    setIntroResource{parts/intro}
+
+    \addChapter{Обзор существующих подходов}{parts/chapter1}
+    \addChapter{Постановка задачи}{parts/chapter2}
+
+\end{thesis}
