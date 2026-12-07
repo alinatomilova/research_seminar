@@ -2,14 +2,14 @@ name: latexmk
 
 on:
   push:
-    branches: [ master ]
+    branches: [ main ]
     paths:
       - 'includes/**'
       - 'parts/**'
       - 'main.tex'
       - '.github/workflows/latexmk.yml'
   pull_request:
-    branches: [ master ]
+    branches: [ main ]
     paths:
       - 'includes/**'
       - 'parts/**'
@@ -33,7 +33,7 @@ jobs:
       - name: Generate PDF
         run: latexmk -pdf main
       - name: Commit PDF
-        if: github.ref == 'refs/heads/master'
+        if: github.ref == 'refs/heads/main'
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
